@@ -1,0 +1,2 @@
+# SEATIFY
+automated seating system
